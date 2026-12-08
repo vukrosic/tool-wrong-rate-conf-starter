@@ -1,0 +1,6 @@
+{"tag": "warm-s300-f0.1", "script": "grpo.py", "args": {"tool": 1, "sft": 300, "sft_tool_frac": 0.1, "steps": 1, "neval": 100}}
+{"tag": "warm-s300-f0.5", "script": "grpo.py", "args": {"tool": 1, "sft": 300, "sft_tool_frac": 0.5, "steps": 1, "neval": 100}}
+{"tag": "warm-s500-f0.1", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.1, "steps": 1, "neval": 100}}
+{"tag": "warm-s500-f0.5", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.5, "steps": 1, "neval": 100}}
+{"tag": "warm-s1000-f0.1", "script": "grpo.py", "args": {"tool": 1, "sft": 1000, "sft_tool_frac": 0.1, "steps": 1, "neval": 100}}
+{"tag": "warm-s1000-f0.5", "script": "grpo.py", "args": {"tool": 1, "sft": 1000, "sft_tool_frac": 0.5, "steps": 1, "neval": 100}}

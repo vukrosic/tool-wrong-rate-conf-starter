@@ -1,0 +1,8 @@
+{"tag": "s500-f0.1-e0.05", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.1, "tool_err": 0.05, "neval": 500}}
+{"tag": "s500-f0.1-e0.15", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.1, "tool_err": 0.15, "neval": 500}}
+{"tag": "s500-f0.5-e0.25", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.5, "tool_err": 0.25, "neval": 500}}
+{"tag": "s500-f0.5-e0.35", "script": "grpo.py", "args": {"tool": 1, "sft": 500, "sft_tool_frac": 0.5, "tool_err": 0.35, "neval": 500}}
+{"tag": "s1000-f0.1-e0.02", "script": "grpo.py", "args": {"tool": 1, "sft": 1000, "sft_tool_frac": 0.1, "tool_err": 0.02, "neval": 500}}
+{"tag": "s1000-f0.1-e0.05", "script": "grpo.py", "args": {"tool": 1, "sft": 1000, "sft_tool_frac": 0.1, "tool_err": 0.05, "neval": 500}}
+{"tag": "s300-f0.1-e0.7", "script": "grpo.py", "args": {"tool": 1, "sft": 300, "sft_tool_frac": 0.1, "tool_err": 0.7, "neval": 500}}
+{"tag": "s300-f0.1-e0.9", "script": "grpo.py", "args": {"tool": 1, "sft": 300, "sft_tool_frac": 0.1, "tool_err": 0.9, "neval": 500}}
